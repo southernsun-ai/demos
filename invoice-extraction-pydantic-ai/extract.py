@@ -72,7 +72,7 @@ with open(csv_file, 'w', newline='') as f:
             items.append(('Tax', invoice.tax))
         for description, amount in items:
             rows.writerow([pdf.name, invoice.vendor, invoice.invoice_number,
-                           invoice.invoice_date, description, amount])
-        print('OK', pdf.name, invoice.total)
+                           invoice.invoice_date, description, f'{amount:.2f}'])
+        print('OK', pdf.name, f'{invoice.total:.2f}')
 
 print('Saved', csv_file)
