@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Invoice 88412</title>
+<style>
+@page { size: letter; margin: 0.6in 0.65in; }
+* { box-sizing: border-box; }
+body { font-family: Helvetica, Arial, sans-serif; color: #1b1b1b; font-size: 10pt; margin: 0; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; }
+.vendor .name { font-size: 17pt; font-weight: 700; letter-spacing: 0.2px; }
+.vendor .sub { color: #555; line-height: 1.45; margin-top: 3px; }
+.doc { text-align: right; }
+.doc h1 { font-size: 20pt; margin: 0 0 6px; letter-spacing: 2px; color: #2f5d3a; }
+.doc table { margin-left: auto; border-collapse: collapse; }
+.doc td { padding: 1px 0 1px 14px; }
+.doc td:first-child { color: #555; text-align: right; }
+.doc td:last-child { font-weight: 700; text-align: right; }
+.parties { display: flex; gap: 40px; margin: 26px 0 18px; }
+.parties .label { font-size: 8pt; color: #666; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 3px; }
+.parties div { line-height: 1.45; }
+.meta { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+.meta th { background: #eef2ec; font-size: 8pt; color: #444; text-transform: uppercase; letter-spacing: 0.8px; text-align: left; padding: 5px 8px; border: 1px solid #cfd8cc; }
+.meta td { padding: 5px 8px; border: 1px solid #cfd8cc; }
+.lines { width: 100%; border-collapse: collapse; }
+.lines th { background: #2f5d3a; color: #fff; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.8px; padding: 6px 8px; text-align: left; }
+.lines th.n, .lines td.n { text-align: right; }
+.lines td { padding: 7px 8px; border-bottom: 1px solid #e2e2e2; vertical-align: top; }
+.lines .code { color: #666; font-family: Menlo, monospace; font-size: 8.5pt; }
+.lines tr.gap td { border: none; padding: 10px 0 4px; font-size: 8pt; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+.bottom { display: flex; justify-content: space-between; margin-top: 18px; }
+.notes { width: 55%; color: #444; line-height: 1.5; font-size: 9pt; }
+.totals { border-collapse: collapse; min-width: 230px; }
+.totals td { padding: 4px 8px; }
+.totals td:last-child { text-align: right; }
+.totals tr.due td { border-top: 2px solid #1b1b1b; font-weight: 700; font-size: 12pt; padding-top: 7px; }
+.foot { position: fixed; bottom: 0; left: 0; right: 0; color: #888; font-size: 8pt; text-align: center; border-top: 1px solid #e2e2e2; padding-top: 6px; }
+</style></head><body>
+<div class="top">
+  <div class="vendor">
+    <div class="name">Tres Arroyos Produce Co.</div>
+    <div class="sub">Wholesale fruit &amp; vegetables<br>Phoenix, AZ<br>(602) 555-0143</div>
+  </div>
+  <div class="doc">
+    <h1>INVOICE</h1>
+    <table>
+      <tr><td>Invoice #</td><td>88412</td></tr>
+      <tr><td>Date</td><td>11/18/2026</td></tr>
+      <tr><td>Customer #</td><td>4471</td></tr>
+    </table>
+  </div>
+</div>
+<div class="parties">
+  <div><div class="label">Bill to</div>Customer 4471<br>Tempe, AZ</div>
+  <div><div class="label">Ship to</div>Back door, kitchen<br>Tempe, AZ</div>
+</div>
+<table class="meta">
+  <tr><th>Terms</th><th>Route</th><th>Delivered</th><th>PO #</th></tr>
+  <tr><td>Net 15</td><td>4</td><td>11/18/2026 6:10 AM</td><td></td></tr>
+</table>
+<table class="lines">
+  <tr><th>Item</th><th>Description</th><th class="n">Qty</th><th class="n">Unit price</th><th class="n">Amount</th></tr>
+  <tr><td class="code">TOM-R25</td><td>Roma tomatoes 25 lb</td><td class="n">2</td><td class="n">31.75</td><td class="n">63.50</td></tr>
+  <tr><td class="code">LET-RH24</td><td>Romaine hearts 24 ct</td><td class="n">3</td><td class="n">38.40</td><td class="n">115.20</td></tr>
+  <tr class="gap"><td colspan="5">Credits / adjustments</td></tr>
+  <tr><td class="code">CR</td><td>Credit: 1 cs romaine, 11/14 delivery</td><td class="n">-1</td><td class="n">38.40</td><td class="n">-38.40</td></tr>
+</table>
+<div class="bottom">
+  <div class="notes">Credit issued for 1 case romaine hearts returned on the 11/14 delivery (wilted).<br>Please reference invoice # with payment. 1.5% per month on balances past due.</div>
+  <table class="totals">
+    <tr><td>Subtotal</td><td>140.30</td></tr>
+    <tr><td>Tax</td><td>0.00</td></tr>
+    <tr class="due"><td>Total due</td><td>$140.30</td></tr>
+  </table>
+</div>
+<div class="foot">Sample invoice for the Southern Sun Pydantic AI guide. Tres Arroyos Produce Co. is not a real company.</div>
+</body></html>
